@@ -1,7 +1,7 @@
 
 # 👩🏻‍💻 Sophia Puridade
 
-**`Profissional de TI | Desenvolvedora em Formação`**
+**`Profissional de TI | Desenvolvedora Python e MySQL`**
 
 Me chamo Sophia Puridade, tenho 21 anos e sou profissional da área de Tecnologia da Informação, com experiência em suporte técnico, redes de computadores e treinamento de equipes. Minha trajetória profissional inclui atuação na operação técnica, realizando diagnósticos, procedimentos de suporte, análise de conectividade e resolução de problemas técnicos além de desenvolvimento de sistemas para treinamento.
 
