@@ -1,4 +1,10 @@
-
+<p align="center">
+  <img
+    src="./banner-sophia.png"
+    width="100%"
+    alt="Sophia Puridade"
+  />
+</p>
 # 👩🏻‍💻 Sophia Puridade
 
 **`Profissional de TI | Desenvolvedora Python e MySQL`**
