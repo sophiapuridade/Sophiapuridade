@@ -1,9 +1,13 @@
 
+<p align="center">
+  <img src="./assets/banner-sophia.png" width="100%" alt="Sophia Puridade">
+</p>
+
 # 👩🏻‍💻 Sophia Puridade
 
 **`Profissional de TI | Desenvolvedora Python e MySQL`**
 
-Me chamo Sophia Puridade, tenho 21 anos e sou profissional da área de Tecnologia da Informação, com experiência em suporte técnico, redes de computadores e treinamento de equipes. Minha trajetória profissional inclui atuação na operação técnica, realizando diagnósticos, procedimentos de suporte, análise de conectividade e resolução de problemas técnicos além de desenvolvimento de sistemas para treinamento.
+Me chamo Sophia Puridade, tenho 21 anos e sou profissional da área de Tecnologia da Informação, com experiência em suporte técnico, redes de computadores e treinamento de equipes. Minha trajetória profissional inclui atuação na operação técnica, realizando diagnósticos, procedimentos de suporte, análise de conectividade e resolução de problemas técnicos, além do desenvolvimento de sistemas para treinamento.
 
 Atualmente, estou direcionando minha carreira para o desenvolvimento de software, aprofundando meus conhecimentos em Python, lógica de programação, desenvolvimento web e banco de dados. Tenho interesse em inteligência artificial, automação de processos e criação de sistemas que solucionem problemas reais.
 
@@ -30,70 +34,14 @@ Acredito na tecnologia como ferramenta de transformação e busco constantemente
 
 ### 🤖 Linguagens e Tecnologias
 
-<img 
-    align="left" 
-    alt="Python"
-    title="Python" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="HTML5"
-    title="HTML5" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="CSS3"
-    title="CSS3" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="JavaScript"
-    title="JavaScript" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="MySQL"
-    title="MySQL" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="Git"
-    title="Git" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="GitHub"
-    title="GitHub" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" 
-/>
-<img 
-    align="left" 
-    alt="VS Code"
-    title="Visual Studio Code" 
-    width="30px" 
-    style="padding-right: 10px;" 
-    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" 
-/>
+<img align="left" alt="Python" title="Python" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"/>
+<img align="left" alt="MySQL" title="MySQL" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"/>
+<img align="left" alt="HTML5" title="HTML5" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"/>
+<img align="left" alt="CSS3" title="CSS3" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"/>
+<img align="left" alt="JavaScript" title="JavaScript" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"/>
+<img align="left" alt="Git" title="Git" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg"/>
+<img align="left" alt="GitHub" title="GitHub" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"/>
+<img align="left" alt="VS Code" title="Visual Studio Code" width="30px" style="padding-right: 10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg"/>
 
 <br/>
 <br/>
@@ -109,9 +57,9 @@ Acredito na tecnologia como ferramenta de transformação e busco constantemente
 - Configuração de modem e ONT
 - Troubleshooting
 - Gestão de chamados e SLA
-- Gerenciamento Python
-- Gerenciamento SQL
-- Python 
+- Desenvolvimento de sistemas para treinamento
+- Programação Python
+- Banco de dados MySQL e SQL
 - Documentação de procedimentos técnicos
 - Microsoft Excel
 - Windows
@@ -130,20 +78,43 @@ Projeto de uma solução de inteligência artificial para auxiliar colaboradores
 
 ---
 
+### 📚 Atualmente estudando
+
+- Python e lógica de programação
+- Banco de dados e SQL
+- Desenvolvimento Web
+- Estrutura de dados
+- Inteligência Artificial
+- Automação de processos
+- Git e GitHub
+
+---
+
 ### 📊 Estatísticas
 
-<p>
+<p align="center">
   <img 
-    align="left" 
-    alt="GitHub Stats" 
-    height="200" 
-    style="padding-right: 10px;" 
+    height="180"
     src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br"
   />
   <img 
-    align="left" 
-    alt="Linguagens mais utilizadas" 
-    height="200" 
+    height="180"
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8"
   />
+</p>
+
+---
+
+### 🐍 GitHub Contribution Snake
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/SEU_USUARIO/SEU_USUARIO/output/github-contribution-grid-snake-dark.svg"
+    alt="Snake Animation"
+    width="100%"
+  />
+</p>
+
+<p align="center">
+  <i>Transformando conhecimento em soluções tecnológicas.</i>
 </p>
