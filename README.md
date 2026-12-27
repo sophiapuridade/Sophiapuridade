@@ -1,7 +1,7 @@
 <p align="center">
   <img src="./banner-sophia.png.png" width="100%" alt="Sophia Puridade">
 </p>
-# 👩🏻‍💻 Sophia Puridade
+Print ("👩🏻‍💻 Sophia Puridade")
 
 **`Profissional de TI | Desenvolvedora Python e MySQL`**
 
