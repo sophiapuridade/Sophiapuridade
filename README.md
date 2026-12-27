@@ -109,6 +109,9 @@ Acredito na tecnologia como ferramenta de transformação e busco constantemente
 - Configuração de modem e ONT
 - Troubleshooting
 - Gestão de chamados e SLA
+- Gerenciamento Python
+- Gerenciamento SQL
+- Python 
 - Documentação de procedimentos técnicos
 - Microsoft Excel
 - Windows
