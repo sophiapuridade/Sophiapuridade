@@ -3,7 +3,7 @@
 
 **`Profissional de TI | Desenvolvedora em Formação`**
 
-Me chamo Sophia Puridade, tenho 21 anos e sou profissional da área de Tecnologia da Informação, com experiência em suporte técnico, redes de computadores e treinamento de equipes. Minha trajetória profissional inclui atuação na operação técnica da Vivo, realizando diagnósticos, procedimentos de suporte, análise de conectividade e resolução de problemas técnicos.
+Me chamo Sophia Puridade, tenho 21 anos e sou profissional da área de Tecnologia da Informação, com experiência em suporte técnico, redes de computadores e treinamento de equipes. Minha trajetória profissional inclui atuação na operação técnica, realizando diagnósticos, procedimentos de suporte, análise de conectividade e resolução de problemas técnicos além de desenvolvimento de sistemas para treinamento.
 
 Atualmente, estou direcionando minha carreira para o desenvolvimento de software, aprofundando meus conhecimentos em Python, lógica de programação, desenvolvimento web e banco de dados. Tenho interesse em inteligência artificial, automação de processos e criação de sistemas que solucionem problemas reais.
 
